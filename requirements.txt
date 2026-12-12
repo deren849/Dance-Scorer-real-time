@@ -1,0 +1,15 @@
+# Library untuk proyek Penilaian Tari (real-time)
+# Instal dengan:  python -m pip install -r requirements.txt
+
+# Deteksi pose tubuh (33 titik). Versi 0.10.30 ke atas memakai "Tasks API".
+# Paket ini otomatis ikut memasang OpenCV (opencv-contrib-python),
+# jadi JANGAN instal opencv-python terpisah, nanti bentrok.
+mediapipe>=0.10.30
+
+# Hitung-hitungan sudut sendi dan skor
+numpy>=1.24
+
+# Memutar musik dari video tari (dipakai di tahap akhir).
+# Pakai pygame-ce (versi komunitas), karena pygame biasa belum mendukung Python 3.14.
+# Cara import-nya tetap sama: import pygame
+pygame-ce>=2.5
